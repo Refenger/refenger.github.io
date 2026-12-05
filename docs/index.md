@@ -1,6 +1,6 @@
 # RefEngine Downloads
 
-## RefEngine 1.9.3
+## RefEngine 1.9.4
 <div align="center"><img src="./WindowIcon.png" alt="VS Matt Legacy" width="100"></div>
 <div align="center"><a href="https://drive.google.com/file/d/1Ouu1o15x7pczfEZyf5XQRKy4Zmn8I3cr/view?usp=sharing">⬇️ Download for Windows</a></div>
 
@@ -58,6 +58,36 @@
         <summary>1 Song</summary>
         <ol>
           <li>New Dasher Destination Hell</li>
+        </ol>
+      </details>
+    </td>
+    <td valign="top" width="33%">
+      <img src="./icon_wii_funkin.png" alt="Wii Funkin" width="150"> 
+      <h3>Wii Funkin</h3>
+      <p><a href="https://drive.google.com/file/d/1BevpE1sOO3HC49NjU4YUBy9QHUSI8R3N/view?usp=sharing">⬇️ Download</a> · v0.1</p>
+      <details>
+        <summary>20 Songs</summary>
+        <ol>
+          <li>Light It Up</li>
+          <li>Ruckus</li>
+          <li>Target Practice</li>
+          <li>Sporting</li>
+          <li>Boxing Match</li>
+          <li>Shimmy</li>
+          <li>Combat</li>
+          <li>One Hit</li>
+          <li>Light It Up WG</li>
+          <li>Target Practice WG</li>
+          <li>Boxing Match WG</li>
+          <li>Been Patient</li>
+          <li>Lazulii</li>
+          <li>Illusion</li>
+          <li>Heavenfall</li>
+          <li>God Mode</li>
+          <li>3hot</li>
+          <li>4hot</li>
+          <li>Long Awaited</li>
+          <li>Snacks</li>
         </ol>
       </details>
     </td>
