@@ -1,6 +1,6 @@
 # RefEngine Downloads
 
-## RefEngine 1.9.5
+## RefEngine 1.9.6
 <div align="center"><img src="./WindowIcon.png" alt="VS Matt Legacy" width="100"></div>
 <div align="center"><a href="https://drive.google.com/file/d/15fnCYRWkXevVylwi8sBPr8r8a64kYcLD/view?usp=sharing">⬇️ Download for Windows</a></div>
 
