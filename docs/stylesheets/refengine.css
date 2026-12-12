@@ -1,0 +1,233 @@
+/* Character Editor palette */
+[data-md-color-scheme="slate"] {
+  color-scheme: dark;
+  --ref-bg: #111113;
+  --ref-panel: #19191c;
+  --ref-input: #242427;
+  --ref-border: #343437;
+  --ref-accent: #d9904e;
+  --ref-text: #e5e5e7;
+  --ref-muted: #929296;
+  --ref-radius: 5px;
+
+  --md-default-bg-color: var(--ref-bg);
+  --md-default-bg-color--light: var(--ref-panel);
+  --md-default-fg-color: var(--ref-text);
+  --md-default-fg-color--light: var(--ref-muted);
+  --md-default-fg-color--lighter: var(--ref-muted);
+  --md-default-fg-color--lightest: var(--ref-border);
+  --md-primary-fg-color: var(--ref-panel);
+  --md-primary-fg-color--dark: var(--ref-bg);
+  --md-primary-bg-color: var(--ref-text);
+  --md-accent-fg-color: var(--ref-accent);
+  --md-accent-bg-color: var(--ref-bg);
+  --md-typeset-color: var(--ref-text);
+  --md-typeset-a-color: var(--ref-accent);
+  --md-footer-bg-color: var(--ref-panel);
+  --md-footer-bg-color--dark: var(--ref-bg);
+}
+
+.md-header {
+  border-bottom: 1px solid var(--ref-border);
+  box-shadow: none;
+}
+
+.md-header__button.md-logo img {
+  width: 1.4rem;
+  height: 1.4rem;
+  object-fit: contain;
+}
+
+.md-search__form {
+  background: var(--ref-input);
+  border-radius: var(--ref-radius);
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--ref-text);
+  font-weight: 700;
+  letter-spacing: normal;
+}
+
+.md-typeset h1 {
+  margin-bottom: 0.8em;
+}
+
+.md-typeset :focus-visible {
+  outline: 2px solid var(--ref-accent);
+  outline-offset: 3px;
+}
+
+.md-typeset .release-panel,
+.md-typeset .mod-card {
+  min-width: 0;
+  background: var(--ref-panel);
+  border: 1px solid var(--ref-border);
+  border-radius: var(--ref-radius);
+  padding: 1rem;
+}
+
+.md-typeset .release-panel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+}
+
+.md-typeset .release-panel img {
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+}
+
+.md-typeset .release-panel h2 {
+  margin: 0;
+}
+
+.md-typeset .mod-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  align-items: start;
+  gap: 0.65rem;
+}
+
+.md-typeset .mod-card {
+  overflow-wrap: anywhere;
+}
+
+.md-typeset .mod-card > img {
+  display: block;
+  width: 6rem;
+  height: 5rem;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.md-typeset .mod-card h3 {
+  margin: 0.75rem 0 0;
+}
+
+.md-typeset .mod-card p {
+  margin: 0.6rem 0;
+}
+
+.md-typeset .mod-version {
+  margin-inline-start: 0.4rem;
+  color: var(--ref-muted);
+  white-space: nowrap;
+}
+
+.md-typeset a.download-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.2rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--ref-border);
+  border-radius: var(--ref-radius);
+  background: var(--ref-input);
+  color: var(--ref-text);
+  font-weight: 600;
+  text-align: center;
+}
+
+.md-typeset a.download-button:hover {
+  border-color: var(--ref-accent);
+}
+
+.md-typeset a.download-button--primary {
+  background: var(--ref-accent);
+  border-color: var(--ref-accent);
+  color: var(--ref-bg);
+}
+
+.md-typeset a.download-button--primary:hover {
+  background: #e7a469;
+}
+
+.md-typeset details.song-list {
+  margin: 0.7rem 0 0;
+  padding: 0;
+  background: var(--ref-bg);
+  border: 1px solid var(--ref-border);
+  border-radius: var(--ref-radius);
+  box-shadow: none;
+}
+
+.md-typeset .song-list > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2.2rem;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0.35rem 0.6rem;
+  background: var(--ref-input);
+  border: 0;
+  border-radius: calc(var(--ref-radius) - 1px);
+  color: var(--ref-text);
+  cursor: pointer;
+  list-style: none;
+}
+
+.md-typeset .song-list > summary::before {
+  content: none;
+}
+
+.md-typeset .song-list > summary::-webkit-details-marker {
+  display: none;
+}
+
+.md-typeset .song-list > summary::marker {
+  content: "";
+}
+
+.md-typeset .song-list > summary::after {
+  content: "";
+  position: static;
+  flex: 0 0 auto;
+  width: 0.38rem;
+  height: 0.38rem;
+  margin-inline-end: 0.12rem;
+  background: none;
+  border: solid var(--ref-muted);
+  border-width: 0 2px 2px 0;
+  mask-image: none;
+  transform: translateY(-0.1rem) rotate(45deg);
+}
+
+.md-typeset .song-list[open] > summary {
+  border-bottom: 1px solid var(--ref-border);
+  border-radius: calc(var(--ref-radius) - 1px) calc(var(--ref-radius) - 1px) 0 0;
+}
+
+.md-typeset .song-list[open] > summary::after {
+  transform: translateY(0.1rem) rotate(225deg);
+}
+
+.md-typeset .song-list > summary:hover::after,
+.md-typeset .song-list[open] > summary::after {
+  border-color: var(--ref-accent);
+}
+
+.md-typeset .song-list > ol {
+  margin: 0;
+  padding: 0.65rem 0.65rem 0.65rem 1.75rem;
+}
+
+.md-typeset .song-list > ol > li {
+  margin-inline-start: 0;
+}
+
+@media (max-width: 35em) {
+  .md-typeset .release-panel {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.7rem;
+  }
+
+  .md-typeset .release-panel > .download-button {
+    grid-column: 1 / -1;
+  }
+}
