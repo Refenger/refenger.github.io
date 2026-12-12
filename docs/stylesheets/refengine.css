@@ -231,3 +231,11 @@
     grid-column: 1 / -1;
   }
 }
+
+/* Signatures and examples in the Script API reference. */
+.md-typeset h2 > code {
+  background: var(--ref-input);
+  border-radius: var(--ref-radius);
+  color: var(--ref-accent);
+  overflow-wrap: anywhere;
+}
