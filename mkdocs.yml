@@ -8,21 +8,14 @@ edit_uri: edit/main/docs/
 theme:
   name: material
   language: ru
+  logo: WindowIcon.png
+  favicon: WindowIcon.png
+  font:
+    text: Roboto
   palette:
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: deep orange
-      accent: amber
-      toggle:
-        icon: material/weather-sunny
-        name: Light Theme
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: deep orange
-      accent: amber
-      toggle:
-        icon: material/weather-night
-        name: Dark Theme
+    scheme: slate
+    primary: custom
+    accent: custom
   features:
     - navigation.instant
     - navigation.tracking
@@ -32,9 +25,11 @@ theme:
     - search.highlight
     - search.suggest
     - content.code.copy
-    - content.action.edit
   icon:
     repo: fontawesome/brands/github
+
+extra_css:
+  - stylesheets/refengine.css
 
 nav:
   - Main: index.md
