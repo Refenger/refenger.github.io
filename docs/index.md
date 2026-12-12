@@ -8,12 +8,6 @@ hide:
 
 [Script API reference](script-api/index.md)
 
-[Script API reference](script-api/index.md)
-
-[Script API reference](script-api/index.md)
-
-[Script API reference](script-api/index.md)
-
 <section class="release-panel" aria-labelledby="release-title">
   <img src="./WindowIcon.png" alt="" width="80" height="80">
   <h2 id="release-title">RefEngine 1.9.6</h2>
