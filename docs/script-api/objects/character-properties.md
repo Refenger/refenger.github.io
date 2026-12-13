@@ -85,3 +85,15 @@ getObjectAnimationPaused(name) / setObjectAnimationPaused(name, paused)
 Boolean playback pause. Keeps the current frame and does not stop song audio. Explicit frame seeking remains available while paused.
 
 See Animation for current-animation queries, frame seeking and end callbacks. Existing Object-Universal Functions control position, scale, angle and alpha.
+
+## `getCharacterAnimationHoldLooped(name, animation)` / `setCharacterAnimationHoldLooped(name, animation, looped)` { #getcharacteranimationholdlooped }
+
+Reads or changes the character animation's hold-loop flag. Default is true. When false, a held sustain stops advancing at HoldTo and can continue after release.
+
+## `getCharacterHoldFrame(name)` { #getcharacterholdframe }
+
+Returns the 0-based displayed frame while the character is singing a currently held sustain, or nil otherwise.
+
+## `isObjectAnimationComplete(name)` { #isobjectanimationcomplete }
+
+Returns true after the current non-looping animation has displayed its last frame for its full duration, false while it is still playing or looping, or nil for an unsupported object.

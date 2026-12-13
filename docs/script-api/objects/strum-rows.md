@@ -10,6 +10,8 @@ StrumRow&lt;n&gt; - the n-th lane of the chart, from 1: StrumRow1, StrumRow2...
 
 \#strumrows - every strum row
 
+\#StrumRow1, #StrumRow2, and so on - the individual strums in that row in lane order. Use this group in the Index field of Set Strum X/Y and Sway Strum X/Y to keep per-strum motion with any key count.
+
 ## Values
 
 x, y - how far the row is moved from its place  

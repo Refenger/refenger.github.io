@@ -56,3 +56,27 @@ Returns true if the note is the player's: on a lane the player plays (or botplay
 Returns how early the note was hit in milliseconds (negative: late). Nil until it's hit.
 
 Every function returns nil when there's no note with that name.
+
+## Runtime note editing
+
+Use names from getUnspawnedNotes or getSpawnedNotes. Edits affect the current play session's queue and active notes, including their sustain parts. After a seek the queue is rebuilt from the chart. Reapply changes in onSeek when needed. The chart files remain unchanged.
+
+## `getNoteSingers(name)` { #getnotesingers }
+
+Returns a new array of assigned character object names, using the lane's defaults and the note type's animation rules. Hit callbacks receive the assignment captured for that hit. Returns an empty array for disabled animations or an unavailable note.
+
+## `setNoteColumn(name, column)` / `setNoteTime(name, time)` { #setnotecolumn }
+
+Moves a queued note or an active head and its sustain to a 1-based column or a non-negative time in milliseconds. Returns false if the target is occupied, the head is unavailable, or the column is outside the layout.
+
+## `setNoteType(name, type)` / `setNoteSingers(name, characterNames)` { #setnotetype }
+
+Changes a queued or active head. Type is 0 for a normal note or a registered note type name. Note type scripts are loaded from the original chart. Singers is an array of object names from the lane's stage point. An empty array restores the lane's defaults. A missing head or invalid assignment returns false.
+
+## `addNote(lane, column, time, length, type, characterNames)` { #addnote }
+
+Queues a note and returns its name. Lane and column are 1-based. Time and optional sustain length are in milliseconds. Type and singers are optional and default to normal with the lane's assigned singers. An unavailable lane or occupied target returns nil. Properties are ready for the normal onNoteSpawn callback.
+
+## `removeNote(name)` { #removenote }
+
+Removes a queued head or an active logical note, including any remaining sustain. Returns false when no such note remains.

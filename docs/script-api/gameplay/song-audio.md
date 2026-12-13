@@ -56,3 +56,7 @@ if wave then
     end
 end
 ```
+
+## `getSongTrackVolume(track)` / `setSongTrackVolume(track, volume)` { #getsongtrackvolume }
+
+Reads or changes the script gain multiplier (0 to 1) for Inst, Voices or Opponent. Default is 1. This multiplies the game's volume and preview mixer, and misses can still temporarily mute Voices. Missing tracks return nil from the getter and false from the setter. Video export uses the gains present when export starts.

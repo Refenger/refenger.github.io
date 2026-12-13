@@ -53,3 +53,7 @@ Returns the actual text block's width and height in virtual pixels using its sel
 ## Other
 
 Once made, a text is an object like any other: all the Object-Universal Functions work with it. Use destroyObject to remove it.
+
+## `getTextBorder(name)` { #gettextborder }
+
+Returns border size in pixels, then r, g and b (0 to 1) for script text. Returns nil for other names.

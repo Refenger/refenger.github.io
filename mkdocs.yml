@@ -19,7 +19,10 @@ theme:
   features:
     - navigation.instant
     - navigation.tracking
-    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs
+    - navigation.tabs
+    - navigation.tabs
     - navigation.top
     - navigation.footer
     - search.highlight
@@ -32,7 +35,53 @@ extra_css:
   - stylesheets/refengine.css
 
 nav:
-  - Main: index.md
+  - Downloads: index.md
+  - Script API:
+      - Overview: script-api/index.md
+      - 'Getting started':
+          - 'Loading Scripts': script-api/getting-started/loading-scripts.md
+          - 'Script Lifecycle': script-api/getting-started/script-lifecycle.md
+          - 'Callbacks': script-api/getting-started/callbacks.md
+          - 'Lua Environment': script-api/getting-started/lua-environment.md
+          - 'Lua Functions': script-api/getting-started/lua-functions.md
+          - 'Units and Coordinates': script-api/getting-started/units-and-coordinates.md
+          - 'Errors and Debugging': script-api/getting-started/errors-and-debugging.md
+      - 'Song and gameplay':
+          - 'Global Variables': script-api/gameplay/global-variables.md
+          - 'Song Functions': script-api/gameplay/song-functions.md
+          - 'Song Audio': script-api/gameplay/song-audio.md
+          - 'Health': script-api/gameplay/health.md
+          - 'Notes': script-api/gameplay/notes.md
+          - 'Events': script-api/gameplay/events.md
+          - 'Modchart': script-api/gameplay/modchart.md
+          - 'Easing': script-api/gameplay/easing.md
+          - 'Seeking': script-api/gameplay/seeking.md
+          - 'Stages': script-api/gameplay/stages.md
+          - 'Note Type and Event Scripts': script-api/gameplay/note-type-and-event-scripts.md
+      - 'Objects and cameras':
+          - 'Object-Universal Functions': script-api/objects/object-universal-functions.md
+          - 'Cameras': script-api/objects/cameras.md
+          - 'Characters': script-api/objects/characters.md
+          - 'Character Properties': script-api/objects/character-properties.md
+          - 'Animation': script-api/objects/animation.md
+          - 'Stage Pictures': script-api/objects/stage-pictures.md
+          - 'Sprites': script-api/objects/sprites.md
+          - 'Texts': script-api/objects/texts.md
+          - 'Videos': script-api/objects/videos.md
+          - 'Strum Rows': script-api/objects/strum-rows.md
+          - 'Strums': script-api/objects/strums.md
+          - 'HUD': script-api/objects/hud.md
+          - 'Screen': script-api/objects/screen.md
+      - 'Media and utilities':
+          - 'Cursor': script-api/utilities/cursor.md
+          - 'Fonts': script-api/utilities/fonts.md
+          - 'Script Sounds': script-api/utilities/script-sounds.md
+          - 'Shaders': script-api/utilities/shaders.md
+          - 'Timers': script-api/utilities/timers.md
+          - 'Window': script-api/utilities/window.md
+      - 'Files, settings and menus':
+          - 'Files and Data': script-api/files-and-menus/files-and-data.md
+          - 'Mod Menus': script-api/files-and-menus/mod-menus.md
 
 markdown_extensions:
   - admonition

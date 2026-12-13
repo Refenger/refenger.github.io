@@ -155,3 +155,35 @@ Returns a table of the names of the group's objects (the group's name with or wi
 ## `getObjectGroups()` { #getobjectgroups }
 
 Returns a table of the names of every group, sorted.
+
+## Visibility, dimensions and drawing
+
+## `getObjectVisible(name)` / `setObjectVisible(name, visible)` { #getobjectvisible }
+
+Reads or sets whether the object is drawn. Hiding keeps its alpha, layer and updates intact. The setter returns true if the object exists.
+
+## `getObjectSize(name)` / `setObjectSize(name, width, height)` { #getobjectsize }
+
+Gets width and height in unscaled pixels. Both dimensions must be positive. On sprites and videos this changes the drawing box, and on animated characters it changes the hitbox. The setter returns false for unsupported objects.
+
+## `getObjectClipRect(name)` / `setObjectClipRect(name, x, y, width, height)` { #getobjectcliprect }
+
+Reads or sets a clip for a sprite, animation, video or script text. x and y are offsets from the object's position in its parent's axes. The transformed rectangle is clipped to its screen-space bounding box. Omit the rectangle to clear it. A missing clip returns nil.
+
+## `getObjectBlendMode(name)` / `setObjectBlendMode(name, mode)` { #getobjectblendmode }
+
+Supports sprites, animated sprites, videos and script text. Modes are alpha, add, subtract, multiply, lighten, darken, screen and replace. Default is alpha.
+
+## Reading parallax and layers
+
+## `getObjectScrollFactorX(name)` / `getObjectScrollFactorY(name)` { #getobjectscrollfactorx }
+
+Returns the object's horizontal or vertical parallax multiplier. Defaults to 1.
+
+## `getObjectParent(name)` / `getObjectLayer(name)` { #getobjectparent }
+
+Returns the named parent or the object's 1-based position in its parent's draw order. A missing parent or layer returns nil.
+
+## `setObjectLayer(name, index)` { #setobjectlayer }
+
+Moves the object within its current parent. 1 is the back and an index beyond the end moves it to the front. Returns false if the object has no layer.

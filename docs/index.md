@@ -10,7 +10,7 @@ hide:
 
 <section class="release-panel" aria-labelledby="release-title">
   <img src="./WindowIcon.png" alt="" width="80" height="80">
-  <h2 id="release-title">RefEngine 1.9.6</h2>
+  <h2 id="release-title">RefEngine 1.9.7</h2>
   <a class="download-button download-button--primary" href="https://drive.google.com/file/d/15fnCYRWkXevVylwi8sBPr8r8a64kYcLD/view?usp=sharing">Download for Windows</a>
 </section>
 
@@ -61,7 +61,7 @@ hide:
   <article class="mod-card">
     <img src="./icon_new_daasher_destination_hell.png" alt="" width="150">
     <h3>New Dasher Destination Hell</h3>
-    <p><a class="download-button" href="https://drive.google.com/file/d/1GVovF6TW7-aJUL6rqzuOEW142zJvDaDc/view?usp=drive_link">Download</a> <span class="mod-version">v1.0</span></p>
+    <p><a class="download-button" href="https://drive.google.com/file/d/1GVovF6TW7-aJUL6rqzuOEW142zJvDaDc/view?usp=drive_link">Download</a> <span class="mod-version">v1.1</span></p>
     <p>Made by: <a href="https://www.youtube.com/@MooshFNF">MooshFNF</a></p>
     <details class="song-list">
       <summary>1 Song</summary>

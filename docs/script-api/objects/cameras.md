@@ -65,3 +65,11 @@ Returns two numbers: the point's x and y (nil: no such point).
 ## Other
 
 All the Object-Universal Functions work with them too.
+
+## `getCameraFocus(camera)` { #getcamerafocus }
+
+Returns a new array of character object names currently targeted by the camera. Includes automatic chart focus and scripted character focus. A camera point, a non-character target or no current target gives an empty array.
+
+## `getCameraX(camera)` / `getCameraY(camera)` / `getCameraZoom(camera)` / `getCameraAngle(camera)` { #getcamerax }
+
+Returns the camera's latest evaluated transform after its modifiers. X and Y are in pixels, zoom is a multiplier and angle is in degrees. Changes to a modifier are reflected on the next camera update.

@@ -33,3 +33,7 @@ Outside of a song they return 0 (getPlaybackRate: 1).
 ## `seekSong(position [milliseconds])` { #seeksong }
 
 Seeks the active song to an absolute timeline position, clamped to its duration. Updates audio, notes, events and onSeek callbacks. Returns false outside an active song. position must be finite. Seeking disables result saving. Do not call from onSeek.
+
+## `setPlaybackRate(rate)` { #setplaybackrate }
+
+Sets gameplay speed and audio pitch together, from 0.25 to 10. A successful change disqualifies the run from song records. Endless and an already-running video export retain their own timeline and return false for a rate change.

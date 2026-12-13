@@ -39,3 +39,7 @@ See Health for setDeadCharacter and getDeadCharacter. They select a character as
 ## Other
 
 All the Object-Universal Functions work with them too.
+
+## `getSingingCharacters()` { #getsingingcharacters }
+
+Returns a new array of character object names displaying left, down, up or right, including registered animation prefixes. A singing pose held on its final frame counts until the animation changes. Miss poses are excluded. For a note's assigned singers, see getNoteSingers in Notes.
