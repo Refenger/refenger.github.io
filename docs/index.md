@@ -10,7 +10,7 @@ hide:
 
 <section class="release-panel" aria-labelledby="release-title">
   <img src="./WindowIcon.png" alt="" width="80" height="80">
-  <h2 id="release-title">RefEngine 1.9.9</h2>
+  <h2 id="release-title">RefEngine 1.9.10</h2>
   <a class="download-button download-button--primary" href="https://drive.google.com/file/d/15fnCYRWkXevVylwi8sBPr8r8a64kYcLD/view?usp=sharing">Download for Windows</a>
 </section>
 
